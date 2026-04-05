@@ -11,7 +11,7 @@
     {
       "id": "libbox",
       "path": ".",
-      "java_package": "io.nekohasekai.libbox",
+      "java_package": "io.adtalos.libbox",
       "csharp_namespace": "SagerNet",
       "csharp_entrypoint": "Libbox",
       "apple_prefix": "Libbox"
@@ -222,9 +222,7 @@
     {
       "type": "csharp",
       "build": "windows",
-      "targets": [
-        "windows/amd64"
-      ],
+      "targets": ["windows/amd64"],
       "languages": [{ "type": "csharp" }],
       "artifacts": [
         {

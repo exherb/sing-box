@@ -62,5 +62,5 @@ characteristics through dex class path and other means, there will be almost no 
 
 ### Chore
 
-* The working directory is located at `/sdcard/Android/data/io.nekohasekai.sfa/files` (External files directory)
+* The working directory is located at `/sdcard/Android/data/io.adtalos.sfa/files` (External files directory)
 * Crash logs is located in `$working_directory/stderr.log`

@@ -125,7 +125,7 @@ func buildAndroidVariant(config AndroidBuildConfig, bindTarget string) {
 		"-o", config.OutputName,
 		"-target", bindTarget,
 		"-androidapi", strconv.Itoa(config.AndroidAPI),
-		"-javapkg=io.nekohasekai",
+		"-javapkg=io.adtalos",
 		"-libname=box",
 	}
 

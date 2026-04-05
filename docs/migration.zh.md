@@ -982,7 +982,7 @@ WireGuard 出站已被弃用，且可以被端点替代。
 
 ```bash
 cd ~/Library/Group\ Containers && \ 
-  mv group.io.nekohasekai.sfa group.io.nekohasekai.sfavt
+  mv group.io.adtalos.sfa group.io.adtalos.sfavt
 ```
 
 ## 1.9.0

@@ -983,7 +983,7 @@ for macOS, you can migrate the data folder using the following command:
 
 ```bash
 cd ~/Library/Group\ Containers && \ 
-  mv group.io.nekohasekai.sfa group.io.nekohasekai.sfavt
+  mv group.io.adtalos.sfa group.io.adtalos.sfavt
 ```
 
 ## 1.9.0
